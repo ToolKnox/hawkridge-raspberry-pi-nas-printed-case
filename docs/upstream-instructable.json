@@ -1,0 +1,744 @@
+{
+    "favorites": 612,
+    "featureFlag": true,
+    "keywords": ["Raspberry Pi NAS"],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "jessyratfink",
+    "urlString": "Raspberry-Pi-NAS",
+    "downloadUrl": "https://content.instructables.com/F4L/2Z8K/LUB8WYL8/F4L2Z8KLUB8WYL8.jpg",
+    "publishDate": "2024-04-01 08:11:18.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Raspberry-Pi-NAS/",
+    "title": "Raspberry Pi NAS",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<p><strong>Tools<\/strong><\/p><p>3D printer with a 200 x 200 mm bed<\/p><p>Soldering iron, a tip for threaded inserts recommended<\/p><p>Side cutter<\/p><p>Screwdriver<\/p><p>Optional: Crimping tool for dupont connectors<\/p><p><strong>Devices for compute and storage<\/strong><\/p><p>Raspberry Pi 4 or 5 with power supply, 2GB RAM is sufficient<\/p><p>Notice: Power supplies with PD will not work because of the minimal USB-C wiring (+/- only)<\/p><p>32 GB micro SD card, SanDisk Extreme PRO recommended<\/p><p>One or two 2.5\" SATA hard disk drives, SSD recommended<\/p><p>One or two USB 3.0 to SATA adapter(s), Sabrent adapter(s) recommended<\/p><p><strong>Software<\/strong><\/p><p>Raspberry Pi Operating System Image (Pi OS Lite, 64-bit no desktop)<\/p><p>NAS Software for Raspberry Pi OS, openmediavault recommended<\/p><p><strong>Component parts<\/strong><\/p><p>10 x M3 brass threaded inserts<\/p><p>10 x M3x5 screws (4 more for the second hard disk drive)<\/p><p>4 x M2.5 brass threaded inserts<\/p><p>4 x M2,5x6 screws<\/p><p>4 x M3x6 countersunk head screws<\/p><p>1 x Keystone module RJ45 Cat 6<\/p><p>1 x RJ45 Cat 6 patch cable (length or color doesn't matter)<\/p><p>1 x USB type C male connector plug to solder<\/p><p>1 x USB type C female connector jack 2 pin with wire<\/p><p>1 x SH1106 1.3\" OLED module I2C 128X64 4 pin<\/p><p>1 x 4 pin cable with Dupont female connectors, either self-made or ready-made<\/p><p>And last but not least, some PLA filament for your printer with the colors you prefer.<\/p>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FHN5L90LUB8WY6Z.jpg",
+        "modifiedDate": "2024-03-28 14:37:37.0",
+        "width": 2048,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/F4L/2Z8K/LUB8WYL8/F4L2Z8KLUB8WYL8.jpg",
+        "imageNotes": [],
+        "id": "F4L2Z8KLUB8WYL8",
+        "height": 2048
+    },
+    "maxStepsAllowed": 151,
+    "id": "EX2RC50LS633P9U",
+    "editVersion": 3056,
+    "homePageFeaturedDate": "2024-04-01 08:11:20.0",
+    "views": 114026,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "jessyratfink",
+    "comments": 47,
+    "author": {
+        "downloadUrl": "https://www.instructables.com/static/defaultIMG/user.MEDIUM.png",
+        "id": "M474JO8LS633K9R",
+        "screenName": "Frank Bernhardt",
+        "isAdmin": false,
+        "followersCount": 18,
+        "recent": []
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 451,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2274.jpg",
+                    "modifiedDate": "2024-03-28 14:36:33.0",
+                    "width": 2048,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHN/5L90/LUB8WY6Z/FHN5L90LUB8WY6Z.jpg",
+                    "imageNotes": [],
+                    "id": "FHN5L90LUB8WY6Z",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2275.jpg",
+                    "modifiedDate": "2024-03-28 14:36:36.0",
+                    "width": 2048,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAG/WKZ4/LUB8WY70/FAGWKZ4LUB8WY70.jpg",
+                    "imageNotes": [],
+                    "id": "FAGWKZ4LUB8WY70",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2279.jpg",
+                    "modifiedDate": "2024-03-28 14:36:38.0",
+                    "width": 1788,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8N/3H3W/LUB8WY7R/F8N3H3WLUB8WY7R.jpg",
+                    "imageNotes": [],
+                    "id": "F8N3H3WLUB8WY7R",
+                    "height": 1788
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/",
+            "id": "S7K7GDULS633PGV",
+            "title": "Raspberry Pi NAS",
+            "body": "<h3><strong>Building a NAS based on a Raspberry Pi<\/strong><\/h3><p><br><\/p><p>When I decided to replace my old NAS with a new one, I didn't want to spend too much money on this. So I looked around and found that there are many NAS kits based on a Raspberry Pi. Now you may ask what was my motivation to create another one instead of choosing one of the existing NAS models? This is quite easy to answer. None of these available models matched my requirements for 100%. And I also enjoy developing new things ...<\/p><p><strong>These were my design goals for the enclosure:<\/strong><\/p><p>Cabling<\/p><ol><li data-list=\"bullet\">Just only the power and network connectors should be accessible from the outside<\/li><li data-list=\"bullet\">Both connectors are on the rear side and next to each other<\/li><li data-list=\"bullet\">Avoid the 90 degree offset for power and network connectors which is typical for Raspberry Pi<\/li><li data-list=\"bullet\">The USB connectors and cables must be all inside the case for a clean design<\/li><\/ol><p>Printing<\/p><ol><li data-list=\"bullet\">There are only a few parts to print: the enclosure tray, device rack and side lid - optional: a stand<\/li><li data-list=\"bullet\">Quick and easy printability is secondary to design - supports are mandatory for the enclosure tray<\/li><li data-list=\"bullet\">A compact size which can be printed on a 200 x 200 mm printer - no large format printer required<\/li><li data-list=\"bullet\">Durable connections - melt-in brass threaded inserts instead of printed threads or clips<\/li><\/ol><p>Miscellaneous<\/p><ol><li data-list=\"bullet\">Must be suitable for both Raspberry Pi models 4 and 5<\/li><li data-list=\"bullet\">No active cooling for noise reduction (0dB noise emission with SSD) @idle: 55°C CPU / 40°C SSD<\/li><li data-list=\"bullet\">Meaningful multi-line display instead of simple status LEDs<\/li><li data-list=\"bullet\">The display brightness will be reduced at night<\/li><li data-list=\"bullet\">Cheap and easily available standard components<\/li><\/ol><h3><br><\/h3><h3>What can you expect?<\/h3><p><br><\/p><p>The following Instructable will show you how to build a Raspberry Pi NAS with the specific enclosure I have designed.<\/p><p>But it will NOT instruct you how to ...<\/p><ol><li data-list=\"bullet\">slice and print STL files with your 3D printer<\/li><li data-list=\"bullet\">setup your Raspberry Pi itself and connect it to the network<\/li><li data-list=\"bullet\">login to your Raspberry Pi via SSH<\/li><li data-list=\"bullet\">use a Linux text editor<\/li><li data-list=\"bullet\">configure the NAS software<\/li><\/ol><p><br><\/p><p><strong>Skill requirements:<\/strong><\/p><ol><li data-list=\"bullet\">This project requires some craftsmanship experience<\/li><li data-list=\"bullet\">You have to be able to solder<\/li><li data-list=\"bullet\">If you want to make your display cable from scratch, you must know how to use a crimping tool<\/li><li data-list=\"bullet\">You must know (or learn) how to configure and manage the NAS software on your Raspberry Pi<\/li><\/ol><p><br><\/p><p><strong>Important advice:<\/strong><\/p><p>Before you start printing the enclosure or buying parts from the BOM below, just assemble the Raspberry Pi and the hard disk loosely wired and check if you get it up and running. If you're successful and you want a cool enclosure for your NAS now, then continue with this Instructable.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 308,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2228.jpg",
+                    "modifiedDate": "2024-03-28 12:47:55.0",
+                    "width": 3072,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2K/ZHSA/LUB8VZTW/F2KZHSALUB8VZTW.jpg",
+                    "imageNotes": [],
+                    "id": "F2KZHSALUB8VZTW",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "rpi-imager.jpg",
+                    "modifiedDate": "2024-03-28 15:25:04.0",
+                    "width": 1024,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FNC/DADR/LUB8X58I/FNCDADRLUB8X58I.jpg",
+                    "imageNotes": [],
+                    "id": "FNCDADRLUB8X58I",
+                    "height": 768
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step1/Prepare-Your-Raspberry-Pi/",
+            "id": "S61UOC4LU5J49GT",
+            "title": "Prepare Your Raspberry Pi",
+            "body": "<p><strong>Installing the Raspberry Pi OS Image<\/strong><\/p><p>The easiest way to install an Operating System (Pi OS) on your Raspberry Pi is to use the Raspberry Pi Imager. You can download it from here: https://www.raspberrypi.com/software/<\/p><p>The Raspberry Pi Imager is really easy to use.<\/p><ul><li>Insert the micro SD card into your computer<\/li><li>Start the Raspberry Pi Imager<\/li><li>Choose your Raspberry Pi Model<\/li><li>Choose the Operating System -&gt; Select '<em>Raspberry Pi OS (Other)<\/em>' -&gt; Select '<em>Raspberry Pi OS Lite (64-bit)<\/em>'<\/li><li>At '<em>Choose Storage<\/em>' select your micro SD memory card<\/li><li>Click '<em>Next<\/em>' and follow the further instructions<\/li><\/ul><p>The following settings should be defined when specifying the image options:<\/p><ul><li>Hostname<\/li><li>Username<\/li><li>Password<\/li><li>Time zone<\/li><li>Keyboard layout<\/li><li>Enable SSH -&gt; Checked<\/li><\/ul><p>When the imaging process has finished successfully, remove the SD card from your computer and insert it into the SD card slot of your Raspberry Pi. Now connect the power cable and the network cable to your Raspberry Pi and wait for the Raspberry Pi to start up.<\/p><p>After a few minutes take a look at your router to determine which IP address has been assigned to your Raspberry Pi. Now you can login to your Raspberry Pi via SSH. Congratulations, you're well on the way to your new Pi NAS.<\/p><p><br><\/p><p><strong>Assigning a static IP address<\/strong><\/p><p><u>Important:<\/u> A network device like a NAS should always have a fixed IP address. The fixed IP address can either be set in the Raspberry Pi OS, via openmediavault or as a static assignment on a DHCP server.<\/p><p><strong>Network name resolution<\/strong><\/p><p>The name resolution can be done via DNS. If there is no DNS server in your network, the host name can alternatively be stored locally in the host file on all computers in the network. The NAS can also be operated without name resolution, but then it can only be accessed by it's IP address.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step1/Prepare-Your-Raspberry-Pi/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 111,
+            "files": [],
+            "showUrl": "/Raspberry-Pi-NAS/step2/Install-Updates-and-Additional-Packages/",
+            "id": "S1TR35YLU5J482B",
+            "title": "Install Updates and Additional Packages",
+            "body": "<p>For a fresh OS installation it's recommended to install any missing updates immediately. Login to your Raspberry Pi via SSH and run this command:<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">sudo apt-get -y update &amp;&amp; sudo apt-get -y upgrade &amp;&amp; sudo reboot<\/div><\/div><p>This will install all available updates and then reboot the system.<\/p><p>After the Raspberry Pi has rebooted successfully, login again and run the following commands one by one to install some packages we will need later:<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">sudo apt-get -y install i2c-tools<\/div><div class=\"ql-code-block\" data-language=\"plain\">sudo apt-get -y install fonts-dejavu-core<\/div><div class=\"ql-code-block\" data-language=\"plain\">sudo apt-get -y install python3-pip<\/div><div class=\"ql-code-block\" data-language=\"plain\">sudo apt-get -y install python3-psutil<\/div><div class=\"ql-code-block\" data-language=\"plain\">sudo apt-get -y install python3-luma.oled<\/div><\/div><p>When all packages are installed, you can shutdown and power off the Raspberry Pi.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step2/Install-Updates-and-Additional-Packages/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 169,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2254.jpg",
+                    "modifiedDate": "2024-03-28 14:36:28.0",
+                    "width": 2475,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSR/UC24/LUB8WY3Q/FSRUC24LUB8WY3Q.jpg",
+                    "imageNotes": [],
+                    "id": "FSRUC24LUB8WY3Q",
+                    "height": 1650
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2255.jpg",
+                    "modifiedDate": "2024-03-28 14:36:31.0",
+                    "width": 2309,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLI/CLY8/LUB8WY5C/FLICLY8LUB8WY5C.jpg",
+                    "imageNotes": [],
+                    "id": "FLICLY8LUB8WY5C",
+                    "height": 1539
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2246.jpg",
+                    "modifiedDate": "2024-03-28 14:36:24.0",
+                    "width": 1197,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIB/O258/LUB8WY0X/FIBO258LUB8WY0X.jpg",
+                    "imageNotes": [],
+                    "id": "FIBO258LUB8WY0X",
+                    "height": 798
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2247.jpg",
+                    "modifiedDate": "2024-03-28 14:36:26.0",
+                    "width": 1335,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F32/JV2R/LUB8WY32/F32JV2RLUB8WY32.jpg",
+                    "imageNotes": [],
+                    "id": "F32JV2RLUB8WY32",
+                    "height": 890
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4E/GDHX/LS63440Y/forge-derivs/7fd2ce981/Raspberry-Pi-NAS---Enclosure.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Raspberry-Pi-NAS---Enclosure.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-02-04 03:57:47.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F3J/69EO/LS634ACS/F3J69EOLS634ACS.png",
+                        "imageNotes": [],
+                        "id": "F3J69EOLS634ACS",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Raspberry Pi NAS - Enclosure.stl",
+                    "modifiedDate": "2024-02-04 03:57:25.0",
+                    "downloadUrl": "https://content.instructables.com/F4E/GDHX/LS63440Y/F4EGDHXLS63440Y.stl",
+                    "id": "F4EGDHXLS63440Y",
+                    "embedResourceUrl": "https://content.instructables.com/F4E/GDHX/LS63440Y/F4EGDHXLS63440Y.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F0M/GIO6/LS7IJGYX/forge-derivs/d0e68f721/Raspberry-Pi-NAS---Lid.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Raspberry-Pi-NAS---Lid.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-02-04 05:06:18.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FZT/Z2NN/LS7IJEAD/FZTZ2NNLS7IJEAD.png",
+                        "imageNotes": [],
+                        "id": "FZTZ2NNLS7IJEAD",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Raspberry Pi NAS - Lid.stl",
+                    "modifiedDate": "2024-02-04 05:05:56.0",
+                    "downloadUrl": "https://content.instructables.com/F0M/GIO6/LS7IJGYX/F0MGIO6LS7IJGYX.stl",
+                    "id": "F0MGIO6LS7IJGYX",
+                    "embedResourceUrl": "https://content.instructables.com/F0M/GIO6/LS7IJGYX/F0MGIO6LS7IJGYX.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FPK/FFVP/LS7IJGZ6/forge-derivs/be6c09b41/Raspberry-Pi-NAS---Rack.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Raspberry-Pi-NAS---Rack.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-02-04 05:06:20.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FVT/Z1BG/LS7IJGAX/FVTZ1BGLS7IJGAX.png",
+                        "imageNotes": [],
+                        "id": "FVTZ1BGLS7IJGAX",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Raspberry Pi NAS - Rack.stl",
+                    "modifiedDate": "2024-02-04 05:05:59.0",
+                    "downloadUrl": "https://content.instructables.com/FPK/FFVP/LS7IJGZ6/FPKFFVPLS7IJGZ6.stl",
+                    "id": "FPKFFVPLS7IJGZ6",
+                    "embedResourceUrl": "https://content.instructables.com/FPK/FFVP/LS7IJGZ6/FPKFFVPLS7IJGZ6.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FIC/1T8Q/LS7IJGZ7/forge-derivs/c4d6e4d61/Raspberry-Pi-NAS---Stand.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Raspberry-Pi-NAS---Stand.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-02-04 05:06:20.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F6P/MXL2/LS7IJGZZ/F6PMXL2LS7IJGZZ.png",
+                        "imageNotes": [],
+                        "id": "F6PMXL2LS7IJGZZ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Raspberry Pi NAS - Stand.stl",
+                    "modifiedDate": "2024-02-04 05:05:59.0",
+                    "downloadUrl": "https://content.instructables.com/FIC/1T8Q/LS7IJGZ7/FIC1T8QLS7IJGZ7.stl",
+                    "id": "FIC1T8QLS7IJGZ7",
+                    "embedResourceUrl": "https://content.instructables.com/FIC/1T8Q/LS7IJGZ7/FIC1T8QLS7IJGZ7.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Raspberry Pi NAS - seethrough.jpg",
+                    "modifiedDate": "2024-02-04 05:20:01.0",
+                    "width": 936,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWL/VFED/LS7IJH9B/FWLVFEDLS7IJH9B.jpg",
+                    "imageNotes": [],
+                    "id": "FWLVFEDLS7IJH9B",
+                    "height": 780
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step3/Print-the-Enclosure-Parts/",
+            "id": "S0R7814LS633PGW",
+            "title": "Print the Enclosure Parts",
+            "body": "<p>The NAS enclosure consists of just four parts. Below you will find the STL files.<\/p><p>The average printing times for the enclosure parts are:<\/p><ul><li>Enclosure tray: approx. 14h 45m<\/li><li>Device rack: approx. 3h 30m<\/li><li>Side lid: approx. 5h 45m<\/li><li>Stand: approx. 5h 15m<\/li><li>Total printing time: approx. 29 hours<\/li><\/ul><p>You need about 350g of filament for all parts.<\/p><p><strong>Printing instructions for the Enclosure Tray<\/strong><\/p><p>The enclosure tray requires support at least for the connector openings at the rear side and the display window at the front. In your slicer software you can choose \"everywhere\" for support. This may generate support for the lid attachment points as well, but this doesn't matter. You should enable organic supports if your slicer software offers this feature.<\/p><p><strong>Printing instructions for the Lid<\/strong><\/p><p>It's recommended to print the outer side on the bed (default setting). This will create the same texture like the outer side of the enclosure.<\/p><p><strong>Printing instructions for the Rack and for the Stand<\/strong><\/p><p>There are no specific recommendations for printing.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step3/Print-the-Enclosure-Parts/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 206,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2160.jpg",
+                    "modifiedDate": "2024-03-23 13:15:20.0",
+                    "width": 3072,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F42/SHXC/LU43OJTF/F42SHXCLU43OJTF.jpg",
+                    "imageNotes": [],
+                    "id": "F42SHXCLU43OJTF",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2161.JPG",
+                    "modifiedDate": "2024-03-23 06:02:41.0",
+                    "width": 3072,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5S/C241/LU2O8ZVT/F5SC241LU2O8ZVT.jpg",
+                    "imageNotes": [],
+                    "id": "F5SC241LU2O8ZVT",
+                    "height": 2048
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step4/Mount-the-Devices-to-the-Rack/",
+            "id": "S4V1JUZLS6344Y9",
+            "title": "Mount the Devices to the Rack",
+            "body": "<p>Use the soldering iron to melt the four M2.5 brass threaded inserts into the rack as shown in the picture. You can use a special adapter for melt-in threads for your soldering iron, as the picture in the next step shows. This makes the process a little bit easier. However, you can also use a normal soldering tip for this. No matter which tool you use, make sure that the threaded insert is melted in vertically and not at an angle.<\/p><p>When you're done with this, mount the hard disk(s) to the rack, each with four M3 screws.<\/p><p>Once the hard disk(s) are in place, attach the Raspberry Pi to the rack with four M2,5 screws. If you perform this step before installing the hard disk(s), it will be very difficult to tighten the screws for the bottom hard disk. This means, whenever you plan to replace a hard disk at a later time, you have to remove the rack from the enclosure and the Raspberry Pi from the rack. This may not be maintenance friendly, but to be honest, how often will you replace a hard disk in your NAS?<\/p><p>Now connect the hard disk(s) to the Raspberry Pi with the SATA to USB cable(s).<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step4/Mount-the-Devices-to-the-Rack/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 374,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2184.jpg",
+                    "modifiedDate": "2024-03-23 13:07:41.0",
+                    "width": 2412,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FIG/3QKW/LU43OJS9/FIG3QKWLU43OJS9.jpg",
+                    "imageNotes": [],
+                    "id": "FIG3QKWLU43OJS9",
+                    "height": 1608
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2185.jpg",
+                    "modifiedDate": "2024-03-23 13:07:43.0",
+                    "width": 3072,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVM/XYOD/LU43OJSL/FVMXYODLU43OJSL.jpg",
+                    "imageNotes": [],
+                    "id": "FVMXYODLU43OJSL",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2240.jpg",
+                    "modifiedDate": "2024-03-28 14:36:21.0",
+                    "width": 3072,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5T/17N5/LUB8WXZZ/F5T17N5LUB8WXZZ.jpg",
+                    "imageNotes": [],
+                    "id": "F5T17N5LUB8WXZZ",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2194.jpg",
+                    "modifiedDate": "2024-03-24 04:21:13.0",
+                    "width": 2457,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FG7/UZBP/LU43PJXU/FG7UZBPLU43PJXU.jpg",
+                    "imageNotes": [],
+                    "id": "FG7UZBPLU43PJXU",
+                    "height": 1638
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2197.jpg",
+                    "modifiedDate": "2024-03-24 05:31:18.0",
+                    "width": 2375,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FDQ/QZQM/LU43PKM0/FDQQZQMLU43PKM0.jpg",
+                    "imageNotes": [],
+                    "id": "FDQQZQMLU43PKM0",
+                    "height": 1583
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2196.jpg",
+                    "modifiedDate": "2024-03-24 05:31:16.0",
+                    "width": 2735,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBI/HCQM/LU43PKLZ/FBIHCQMLU43PKLZ.jpg",
+                    "imageNotes": [],
+                    "id": "FBIHCQMLU43PKLZ",
+                    "height": 1823
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step5/Prepare-the-Enclosure-Tray/",
+            "id": "SH3MBK7LU2O8ZVU",
+            "title": "Prepare the Enclosure Tray",
+            "body": "<p>After printing the enclosure tray, remove all supports. Use the soldering iron to melt six of the M3 brass threaded inserts into the bottom of the enclosure tray. Then melt another four M3 brass threaded inserts into the lid attachment points.<\/p><p>The next step is to prepare the power connection. As the rear opening on the enclosure is unfortunately too small for a USB plug, the wires of the USB socket must be soldered to the USB plug inside the enclosure. If not already done, both wire ends must be stripped and tinned. Now guide the two wires of the USB-C socket into the housing from the outside and press the socket firmly into the opening from the outside. Before you start soldering, don't forget to slide the connector housing over the wires. Now solder the wires to the plug, the black wire to pin G and the red wire to pin V. The position of these pins may vary by the manufacturer of the USB plug. Finally, slide the housing over the USB plug. A drop of hot glue inside the housing will fix the plug housing components much better.<\/p><p><u>Notice for Raspberry Pi 5:<\/u> Some power supplies like the official Raspberry Pi model 5 power supply (27W) are using the USB-C PD technology. Keep in mind that USB-C PD needs additional wiring to transfer data which doesn't work with the simple USB socket in this project. If you are running a Raspberry Pi 5 then you should use a standard non-PD 5V power supply with at least 25W (5A) and add the value <em>usb_max_current_enable=1<\/em> to the file /boot/firmware/config.txt<\/p><p>Now it's time to install the OLED display to the enclosure. Important: The OLED display is quite sensitive and installation is not that easy. Make sure that you do not exert too much pressure on the display and do not bend it under any circumstances. It is better to bend the housing slightly to place the display in the holder.<\/p><p>The upper side of the display is the side with the four post connectors. Put the display with the bottom side into the holder and then let it snap into place with the upper side a the two brackets, as shown in the picture.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step5/Prepare-the-Enclosure-Tray/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 47,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "IMG_2200.jpg",
+                "modifiedDate": "2024-03-24 06:25:20.0",
+                "width": 2939,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FGS/FZRX/LU5J41DS/FGSFZRXLU5J41DS.jpg",
+                "imageNotes": [],
+                "id": "FGSFZRXLU5J41DS",
+                "height": 1959
+            }],
+            "showUrl": "/Raspberry-Pi-NAS/step6/Install-the-Rack-Into-the-Enclosure/",
+            "id": "S1X4O14LU5J499X",
+            "title": "Install the Rack Into the Enclosure",
+            "body": "<p>Place the rack in the enclosure and secure it with six M3 screws. It is advantageous to use a magnetic screwdriver for this, as there is little space at the back of the enclosure.<\/p><p>Plug the USB-C connector into the power supply socket in the Raspberry Pi.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step6/Install-the-Rack-Into-the-Enclosure/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 284,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2320.jpg",
+                    "modifiedDate": "2024-04-04 00:07:02.0",
+                    "width": 2457,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOH/3U1H/LUJTJ494/FOH3U1HLUJTJ494.jpg",
+                    "imageNotes": [],
+                    "id": "FOH3U1HLUJTJ494",
+                    "height": 1638
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2326.jpg",
+                    "modifiedDate": "2024-03-29 13:06:53.0",
+                    "width": 2048,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0U/19FF/LUCOC0EI/F0U19FFLUCOC0EI.jpg",
+                    "imageNotes": [],
+                    "id": "F0U19FFLUCOC0EI",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2327.jpg",
+                    "modifiedDate": "2024-03-29 13:06:56.0",
+                    "width": 1322,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTB/LIDD/LUCOC0FI/FTBLIDDLUCOC0FI.jpg",
+                    "imageNotes": [],
+                    "id": "FTBLIDDLUCOC0FI",
+                    "height": 1322
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2328.jpg",
+                    "modifiedDate": "2024-03-29 13:06:58.0",
+                    "width": 1513,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FOF/R1A1/LUCOC0GJ/FOFR1A1LUCOC0GJ.jpg",
+                    "imageNotes": [],
+                    "id": "FOFR1A1LUCOC0GJ",
+                    "height": 1513
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2329.jpg",
+                    "modifiedDate": "2024-03-29 13:07:00.0",
+                    "width": 1274,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FUB/I7IB/LUCOC0GK/FUBI7IBLUCOC0GK.jpg",
+                    "imageNotes": [],
+                    "id": "FUBI7IBLUCOC0GK",
+                    "height": 1274
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2331.jpg",
+                    "modifiedDate": "2024-03-29 13:07:02.0",
+                    "width": 1312,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F5U/GUPG/LUCOC0IO/F5UGUPGLUCOC0IO.jpg",
+                    "imageNotes": [],
+                    "id": "F5UGUPGLUCOC0IO",
+                    "height": 1312
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2333.jpg",
+                    "modifiedDate": "2024-03-29 13:07:04.0",
+                    "width": 1407,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1L/GAW7/LUCOC0IP/F1LGAW7LUCOC0IP.jpg",
+                    "imageNotes": [],
+                    "id": "F1LGAW7LUCOC0IP",
+                    "height": 1407
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2335.jpg",
+                    "modifiedDate": "2024-03-29 13:07:06.0",
+                    "width": 3072,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FID/VQEH/LUCOC0KX/FIDVQEHLUCOC0KX.jpg",
+                    "imageNotes": [],
+                    "id": "FIDVQEHLUCOC0KX",
+                    "height": 2048
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step7/Assemble-the-Network-Cable/",
+            "id": "SYFX4YOLU5J49A0",
+            "title": "Assemble the Network Cable",
+            "body": "<p>Using a keystone module for the network connection gives you a lot of advantages to direct cabling. The LAN port is accessible from outside, you can connect and disconnect the LAN cable very easily. If you are currently using a Raspberry Pi 4 for your NAS and want to upgrade to a Raspberry Pi 5 at a later time, you don't need a new enclosure because the internal adapter is flexible and fits to the Raspberry 4 as well to the Raspberry Pi 5.<\/p><p><br><\/p><p>Since written instructions are not so easy to understand, especially if you never wired a keystone module, I have added some pictures to clearly explain the individual steps.<\/p><ul><li>Cut 25 cm off one end of a patch cable and strip 3 cm of insulation from the cable at the open end.<\/li><li>Bend the shield back to gain access to the wires. Twist the shield around the cable.<\/li><li>Remove the plastic wrap which is around the wires<\/li><li>Feed the wires through the frame: The wires for pins 1,2,3 and 6 on the left, the wires for pins 4,5,7 and 8 on the right.<\/li><li>Fix the wires in the frame and use a sidecutter to cut them off<\/li><li>Push the frame onto the contacts and close the metal housing halves until they click firmly into place<\/li><li>Use the cable tie to create the strain relief<\/li><li>Install the keystone module to the enclosure. First insert the module at the top and then swing it downwards until the plastic hook clicks into place<\/li><li>Plug the patch cable connector into the Raspberry Pi's network socket<\/li><li>Now connect a network cable and the power supply to your NAS and check whether the network connection is functional<\/li><\/ul>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step7/Assemble-the-Network-Cable/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 320,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2286.jpg",
+                    "modifiedDate": "2024-03-29 09:51:24.0",
+                    "width": 2579,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSZ/OHVT/LUCOBOBD/FSZOHVTLUCOBOBD.jpg",
+                    "imageNotes": [],
+                    "id": "FSZOHVTLUCOBOBD",
+                    "height": 1719
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2285.jpg",
+                    "modifiedDate": "2024-03-29 09:51:20.0",
+                    "width": 2562,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBD/UCSK/LUCOBOAL/FBDUCSKLUCOBOAL.jpg",
+                    "imageNotes": [],
+                    "id": "FBDUCSKLUCOBOAL",
+                    "height": 1708
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2305.jpg",
+                    "modifiedDate": "2024-03-29 09:51:31.0",
+                    "width": 1507,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FON/0W27/LUCOBOEB/FON0W27LUCOBOEB.jpg",
+                    "imageNotes": [],
+                    "id": "FON0W27LUCOBOEB",
+                    "height": 1507
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2287.jpg",
+                    "modifiedDate": "2024-03-29 09:51:27.0",
+                    "width": 3072,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKC/1VQ1/LUCOBOC6/FKC1VQ1LUCOBOC6.jpg",
+                    "imageNotes": [],
+                    "id": "FKC1VQ1LUCOBOC6",
+                    "height": 2048
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2303.jpg",
+                    "modifiedDate": "2024-03-29 09:51:29.0",
+                    "width": 1581,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7B/Y0MG/LUCOBOCU/F7BY0MGLUCOBOCU.jpg",
+                    "imageNotes": [],
+                    "id": "F7BY0MGLUCOBOCU",
+                    "height": 1054
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2306.jpg",
+                    "modifiedDate": "2024-04-03 12:42:53.0",
+                    "width": 1709,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPC/91LJ/LUJTJHEZ/FPC91LJLUJTJHEZ.jpg",
+                    "imageNotes": [],
+                    "id": "FPC91LJLUJTJHEZ",
+                    "height": 1139
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step8/Connect-the-OLED-Display-to-the-Raspberry-Pi/",
+            "id": "SJU802HLU5J482C",
+            "title": "Connect the OLED Display to the Raspberry Pi",
+            "body": "<p>The OLED display has four pins and the Raspberry Pi GPIO has 40 pins. The challenge is to connect the right pins together.<\/p><p>That's why we have to define the cabling diagram beforehand:<\/p><ul><li>GPIO pin 1 &lt;=&gt; display VCC<\/li><li>GPIO pin 3 &lt;=&gt; display SDA<\/li><li>GPIO pin 5 &lt;=&gt; display SCK<\/li><li>GPIO pin 9 &lt;=&gt; display GND<\/li><\/ul><p>These are the GPIO pin numbers and not the GPIO port numbers!<\/p><p>If you are not sure with the GPIO pin numbering, you can run the command<\/p><pre class=\"ql-syntax\" spellcheck=\"false\">pinout<br><\/pre><p>on your Raspberry Pi. This gives you an overview of your Raspberry Pi board to identify the corresponding GPIO pins.<\/p><p><u>Important:<\/u> The position of the pins on your OLED display may vary depending on the manufacturer. Be sure to check the designation of the pins on the display before connecting the display to the Raspberry GPIO pins!<\/p><p><br><\/p><p>There are different ways for connecting the the OLED display to the Raspberry Pi. The professional method is to build your custom cable like I did for my production NAS. I took a 4-pin CD-ROM audio cable and cut the cable to approx. 30 cm length. At each end I crimped four female Dupont connectors to the wires. The four Dupont connectors are inserted into suitable connector housings. There is a 4-pin connector housing on the display side, and a 5-pin housing on the side for the Raspberry Pi. The connectors are inserted into the housings according to the wiring diagram. The cable ends are finished with shrink tubing to make it look nice.<\/p><p>If you're not familiar with crimping or don't want to buy a complete set with crimping pliers and connectors for one-time use, then can use female Dupont jumper cables with sockets on both sides instead. They cables must be at least 20 cm long. It's not quite as pretty, but it's a very cheap, easy and quick solution and it serves exactly the purpose.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step8/Connect-the-OLED-Display-to-the-Raspberry-Pi/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 633,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "OLED_Display.jpg",
+                    "modifiedDate": "2024-03-28 11:11:57.0",
+                    "width": 1306,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRM/1IX8/LUB8VV4Y/FRM1IX8LUB8VV4Y.jpg",
+                    "imageNotes": [],
+                    "id": "FRM1IX8LUB8VV4Y",
+                    "height": 780
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "oledinfo.py",
+                    "modifiedDate": "2026-01-05 13:52:28.0",
+                    "downloadUrl": "https://content.instructables.com/F49/KK4Z/MK1O56WQ/F49KK4ZMK1O56WQ.py",
+                    "id": "F49KK4ZMK1O56WQ"
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step9/Install-the-OLED-Software/",
+            "id": "S8HALTJLU5J482D",
+            "title": "Install the OLED Software",
+            "body": "<p>At the end of this section you find the file oledinfo.py attached. This program shows different screens on the OLED display with useful information about your NAS. The screens do change every 10 seconds in an endless loop. The brightness of the display will be reduced between 10 p.m. and 7 a.m. As this program is Python code you may easily modify it for your own needs.<\/p><p>Before you start installing the software, you must enable the I2C interface on your Raspberry Pi. Login to your Raspberry Pi via SSH and start the Raspberry Pi Configuration Tool by entering<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">sudo raspi-config<\/div><\/div><p>on the command line.<\/p><p>In the Configuration Tool go to '<em>3 Interface Options<\/em>' and select '<em>I4 I2C<\/em>'. Then you will be asked<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">Would you like the ARM I2C interface to be enabled?<\/div><\/div><p>Choose '<em>&lt;Yes&gt;<\/em>' to enable the I2C interface. After confirming the success dialog, leave the Configuration Tool by selecting the '<em>&lt;Finish&gt;<\/em>' button or pressing the Esc key.<\/p><p>Now run the command<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">sudo i2cdetect -y 1<\/div><\/div><p>and you should get a table like this one:<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">&nbsp;   &nbsp;0&nbsp; 1 &nbsp;2 &nbsp;3 &nbsp;4 &nbsp;5 &nbsp;6 &nbsp;7 &nbsp;8 &nbsp;9 &nbsp;a &nbsp;b &nbsp;c &nbsp;d &nbsp;e &nbsp;f<\/div><div class=\"ql-code-block\" data-language=\"plain\">00:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-- -- -- -- -- -- -- --<\/div><div class=\"ql-code-block\" data-language=\"plain\">10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --<\/div><div class=\"ql-code-block\" data-language=\"plain\">20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --<\/div><div class=\"ql-code-block\" data-language=\"plain\">30: -- -- -- -- -- -- -- -- -- -- -- -- 3c -- -- --<\/div><div class=\"ql-code-block\" data-language=\"plain\">40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --<\/div><div class=\"ql-code-block\" data-language=\"plain\">50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --<\/div><div class=\"ql-code-block\" data-language=\"plain\">60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --<\/div><div class=\"ql-code-block\" data-language=\"plain\">70: -- -- -- -- -- -- -- --<\/div><\/div><p>If you see the '<em>3c<\/em>' in this table, the OLED display was detected and everything is fine. If not, so check the cabling as described in step before.<\/p><p>The attached file oledinfo.py contains the Python code for the display output. Now as your OLED display is functional, you can copy the file oledinfo.py to your user's home directory on your Raspberry Pi. The easiest way to do this is to copy the file using the scp command. The scp command is available on most platforms, not just Linux.<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">scp oledinfo.py admin@192.168.1.4:/home/admin<\/div><\/div><p>This example assumes that your Raspberry Pi user is 'admin' and your Raspberry Pi has the IP address 192.168.1.4. Adjust the values to your configuration.<\/p><p>Now login to your Raspberry Pi and run the following commands<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">sudo mv /home/admin/oledinfo.py /usr/local/bin/<\/div><div class=\"ql-code-block\" data-language=\"plain\">sudo chown 0:0 /usr/local/bin/oledinfo.py &amp;&amp; sudo chmod 755 /usr/local/bin/oledinfo.py<\/div><\/div><p>to move the file to the right location, set the owner and the permissions of this file.<\/p><p>To test the display run the command<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">/usr/local/bin/oledinfo.py<\/div><\/div><p>When everything went well, your OLED display should now begin to show some output.<\/p><p>You can stop the execution of this program by hitting Ctrl+C.<\/p><p><br><\/p><p>Finally you have to configure the file to be executed each time when your Raspberry Pi starts. This will be done by adding a command with the tag @reboot in the system's crontab.<\/p><p>Enter the command<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">sudo crontab -e<\/div><\/div><p>to edit the crontab.<\/p><p>Add the line<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">@reboot /usr/bin/python3 /usr/local/bin/oledinfo.py<\/div><\/div><p>to the end of the crontab. When you save the file and leave the editor, the new crontab will be installed.<\/p><p>Now reboot your Raspberry Pi to check whether the display is activated on system start:<\/p><div class=\"ql-code-block-container\"><div class=\"ql-code-block\" data-language=\"plain\">sudo reboot<\/div><\/div><p>Don't worry if the openmediavault logo does not appear on the display. As long as openmediavault is not installed, the logo will not be shown.<\/p><p><br><\/p><p>Update on the file oledinfo.py:<\/p><p>Version 1.0.4 - compatibility fixes for Debian 13 trixie and Python 3.13<\/p><p>md5sum: d92cb8c02fb7ed2de4e76bdf00c110f7<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step9/Install-the-OLED-Software/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 44,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "IMG_2316.jpg",
+                    "modifiedDate": "2024-03-29 10:05:53.0",
+                    "width": 2502,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQA/0BXG/LUCOBQUM/FQA0BXGLUCOBQUM.jpg",
+                    "imageNotes": [],
+                    "id": "FQA0BXGLUCOBQUM",
+                    "height": 1668
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "FHN5L90LUB8WY6Z.jpg",
+                    "modifiedDate": "2024-03-29 10:06:22.0",
+                    "width": 2048,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKB/J6MR/LUCOBQWL/FKBJ6MRLUCOBQWL.jpg",
+                    "imageNotes": [],
+                    "id": "FKBJ6MRLUCOBQWL",
+                    "height": 2048
+                }
+            ],
+            "showUrl": "/Raspberry-Pi-NAS/step10/Completion-of-the-NAS-Enclosure/",
+            "id": "SBBYYG3LU5J482F",
+            "title": "Completion of the NAS Enclosure",
+            "body": "<p>Use the four M3x6 countersunk head screws to attach the side lid to the enclosure tray and place the enclosure on the stand. And that was about it.<\/p><p>Now plug in the network cable and the power supply and let yor NAS start up.<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step10/Completion-of-the-NAS-Enclosure/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 186,
+            "files": [],
+            "showUrl": "/Raspberry-Pi-NAS/step11/Install-the-NAS-Software-Openmediavault/",
+            "id": "SAPAMVFLU5J482E",
+            "title": "Install the NAS Software Openmediavault",
+            "body": "<p>After the hardware is ready for operation, comes the most important point: the NAS software.<\/p><p>Of course you can install any NAS software you like. In the following, the installation of openmediavault is described, as the installation is easy to perform and the web-based user interface makes it simple to manage.<\/p><p>Installing openmedivault is quite straightforward. To install the openmediavault software, login to your raspberry Pi via SSH and run the command<\/p><pre class=\"ql-syntax\" spellcheck=\"false\">sudo wget -O - https://github.com/OpenMediaVault-Plugin-Developers/installScript/raw/master/install | sudo bash<br><\/pre><p>This may take a while, depending on your Internet connection speed and the speed of your micro SD card. Enough time for a cup of coffee.<\/p><p>When the installation has finished, start a browser on your computer and go to<\/p><pre class=\"ql-syntax\" spellcheck=\"false\">http://192.168.1.4<br><\/pre><p>(or whatever IP address your Raspberry Pi has)<\/p><p><u>Important:<\/u> Use the http:// prefix as the HTTPS protocol is not enabled by default. You may enable HTTPS later.<\/p><p>The openmediavault login page should appear in your browser and you can login to your openmediavault instance with the following credentials:<\/p><p>User: admin<\/p><p>Password: openmediavault<\/p><p><br><\/p><p>Now you can start to configure your NAS. Have a lot of fun!<\/p>",
+            "url": "https://www.instructables.com/Raspberry-Pi-NAS/step11/Install-the-NAS-Software-Openmediavault/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "raspberry-pi",
+            "title": "Raspberry Pi",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EX2RC50LS633P9U",
+    "modifiedDate": "2026-01-05 13:52:45.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [],
+    "suppliesFiles": [{
+        "image": true,
+        "embedType": "NONE",
+        "name": "IMG_2187.jpg",
+        "modifiedDate": "2024-03-24 02:19:59.0",
+        "width": 2847,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FUU/Y9YT/LU43PJGE/FUUY9YTLU43PJGE.jpg",
+        "imageNotes": [],
+        "id": "FUUY9YTLU43PJGE",
+        "height": 1898
+    }],
+    "status": "PUBLISHED",
+    "featuredDate": "2024-04-01 08:11:20.0"
+}
