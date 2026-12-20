@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D Printed Raspberry Pi NAS Case with OLED Status Display — Bill of Material</title>
+  <style>
+    :root { color-scheme: light; --ink:#10141a; --muted:#647080; --line:#d7dce3; --soft:#f5f7fa; --dark:#0f1724; --accent:#d95f21; --link:#0645ad; }
+    body { margin:0; font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif; color:var(--ink); background:#fff; }
+    header { background:linear-gradient(135deg,#0b0f16,#182334); color:white; padding:2.5rem min(7vw,5rem); }
+    header p { margin:.3rem 0 0; color:#cbd5e1; }
+    main { max-width:1180px; margin:0 auto; padding:2rem min(4vw,2rem) 4rem; }
+    h1 { margin:0; font-size:clamp(2rem,5vw,4rem); letter-spacing:-.04em; }
+    h2 { margin:2rem 0 .75rem; font-size:1.2rem; text-transform:uppercase; letter-spacing:.06em; color:var(--dark); }
+    h2 span { color:var(--muted); font-weight:500; text-transform:none; letter-spacing:0; }
+    .meta { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem; }
+    .meta a, .meta span { color:white; border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.45rem .75rem; text-decoration:none; }
+    .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin:1.25rem 0 2rem; }
+    .card { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:1rem; }
+    .card strong { display:block; font-size:1.8rem; }
+    table { width:100%; border-collapse:collapse; border:1px solid var(--line); }
+    th, td { padding:.7rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { background:#eef2f6; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:#384252; }
+    tr:nth-child(even) td { background:#fbfcfd; }
+    .qty { white-space:nowrap; font-weight:700; width:5rem; }
+    a { color:var(--link); }
+    .primary-link { font-weight:700; color:#a44416; }
+    .muted, .empty { color:var(--muted); }
+    footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2rem; padding-top:1rem; font-size:.9rem; }
+    @media print { header { color:#000; background:#fff; border-bottom:2px solid #000; } .meta a, .meta span { color:#000; border-color:#999; } a { color:#000; } }
+    .more ul { columns:3 220px; padding-left:1.2rem; } .more li { margin:.3rem 0; }
+  </style>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const refHost = (() => {
+        try { return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (_) { return ''; }
+      })();
+      const inferredSource = params.get('utm_source') || params.get('src') ||
+        (refHost.includes('printables') ? 'printables' :
+         refHost.includes('makerworld') ? 'makerworld' :
+         refHost.includes('thingiverse') ? 'thingiverse' :
+         refHost.includes('github') ? 'github' : 'direct');
+      const campaign = params.get('utm_campaign') || "raspberry-pi-nas-printed-case";
+      document.querySelectorAll('a[data-affiliate-link="1"]').forEach((a) => {
+        try {
+          const u = new URL(a.href, window.location.href);
+          if (!u.searchParams.has('utm_source')) u.searchParams.set('utm_source', inferredSource);
+          if (!u.searchParams.has('utm_medium')) u.searchParams.set('utm_medium', 'bom_page');
+          if (!u.searchParams.has('utm_campaign')) u.searchParams.set('utm_campaign', campaign);
+          if (!u.searchParams.has('utm_content')) u.searchParams.set('utm_content', a.dataset.affiliateProvider || 'affiliate');
+          a.href = u.toString();
+          a.rel = 'noopener sponsored nofollow';
+          a.target = '_blank';
+        } catch (_) {}
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <p>Bill of Material</p>
+    <h1>3D Printed Raspberry Pi NAS Case with OLED Status Display</h1>
+    <p>Clickable browser version for ordering and build planning.</p>
+    <div class="meta"><span>Revision 2026-12-19</span><span>23 rows</span><a href="https://github.com/ToolKnox/hawkridge-raspberry-pi-nas-printed-case">Open 3D model listing</a></div>
+  </header>
+  <main>
+    <div class="summary">
+      <div class="card"><span>Rows</span><strong>23</strong></div>
+      <div class="card"><span>Total quantity</span><strong>56</strong></div>
+      <div class="card"><span>Updated</span><strong>2026-12-20</strong></div>
+    </div>
+    <section class="category"><h2>Computer and storage <span>5 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Raspberry Pi 4 Model B, 4 GB</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4CWae7x">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/oqg3sCP">Amazon / Geniuslink</a></td><td>Pick the 4GB option. The case also fits a Pi 5 (then see the Pi 5 supply note in the guide).</td></tr>
+<tr><td class="qty">1</td><td><strong>Raspberry Pi 4 USB-C power supply, 5.1 V 3 A, fixed cable, no USB PD</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3D0xGPj">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/uolz8Yi">Amazon / Geniuslink</a></td><td>Fixed 5.1 V, own cable, no USB PD. Pick the US plug. Guide step 5 checks 5 V at the plug.</td></tr>
+<tr><td class="qty">1</td><td><strong>microSD card 32 GB, A1/A2 class (SanDisk Extreme PRO or similar)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4LBkgDf">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/g9D9">Amazon / Geniuslink</a></td><td>Pick the 32GB option. Holds Raspberry Pi OS Lite and openmediavault.</td></tr>
+<tr><td class="qty">×2</td><td><strong>2.5 inch SATA SSD, 1 TB</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c41g78oH">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/GJCehIA">Amazon / Geniuslink</a></td><td>Pick the 1TB option. One drive works; the rack holds a second one.</td></tr>
+<tr><td class="qty">×2</td><td><strong>USB 3.0 to 2.5 inch SATA adapter cable (Sabrent type)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c31UyAIh">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/e16aV6a">Amazon / Geniuslink</a></td><td>One per drive, inside the case to a blue USB 3 port. AE: pick option USB 3.0 (no power brick for 2.5 inch).</td></tr></tbody></table></section><section class="category"><h2>Display, power and network <span>7 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>SH1106 1.3 inch OLED 128x64, I2C, 4 pin</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c32Lkrpb">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/AgHx">Amazon / Geniuslink</a></td><td>Pick White, I2C 4Pin (not 7-pin SPI). oledinfo.py drives an SH1106 at I2C address 0x3C.</td></tr>
+<tr><td class="qty">1</td><td><strong>Dupont jumper wires, female-female, 20 cm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4bBdEfL">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/XCeafh">Amazon / Geniuslink</a></td><td>Pick 40pcs female-female 20cm. Four wires from the OLED to Pi pins 1, 3, 5 and 9.</td></tr>
+<tr><td class="qty">1</td><td><strong>USB-C female panel socket, 2 pin with wires</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3MNwRjJ">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/9homQ">Amazon / Geniuslink</a></td><td>Pick Black. Rubber body with a 15.5 x 9 mm flange pushes into the 14.2 x 5.5 mm rear slot.</td></tr>
+<tr><td class="qty">1</td><td><strong>USB-C male plug to solder, with housing</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3UgJW45">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/zMsqAGF">Amazon / Geniuslink</a></td><td>Inner plug for the Pi power input. AE: pick option C (black housing). Solder red to VCC, black to GND.</td></tr>
+<tr><td class="qty">1</td><td><strong>Cat6 RJ45 keystone jack, tool-less</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3FtPFrr">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/CYlGCut">Amazon / Geniuslink</a></td><td>Tool-less: the wires are pressed in by hand. Snaps into the 16 x 14.5 mm rear opening. AE: pick CAT6.</td></tr>
+<tr><td class="qty">1</td><td><strong>Cat6 patch cable, 1 ft or longer</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c32jd07L">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/QJ9Ql4">Amazon / Geniuslink</a></td><td>Pick 0.5m (any colour). Cut 25 cm off one end for the inner lead to the Pi.</td></tr>
+<tr><td class="qty">1</td><td><strong>Small cable ties, 100 mm</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3Mlabtj">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/urzW">Amazon / Geniuslink</a></td><td>Strain relief on the keystone jack.</td></tr></tbody></table></section><section class="category"><h2>Hardware <span>6 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">×10</td><td><strong>M3 brass heat-set insert, about 4.6 mm OD, 4-5.7 mm long</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c31ikQf3">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/ZNDE4a6">Amazon / Geniuslink</a></td><td>6 in the tray floor, 4 for the lid; printed holes 4.1 mm. Amazon: M3 x D5 x L4. AE: pick M3*5.7-OD4.6.</td></tr>
+<tr><td class="qty">×4</td><td><strong>M2.5 brass heat-set insert, 4 mm long, 4 mm OD</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c2QJg6M9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/F0Qd">Amazon / Geniuslink</a></td><td>AE: pick M2.5*L4*4. Rack mounting points for the Pi; printed holes are 3.5 mm.</td></tr>
+<tr><td class="qty">×14</td><td><strong>M3 x 5 mm socket head cap screw</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4EIssGH">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/VYrz">Amazon / Geniuslink</a></td><td>AE: pick M3 x 5mm. 6 hold the rack in the tray, 4 per drive (2 drives).</td></tr>
+<tr><td class="qty">×4</td><td><strong>M2.5 x 6 mm socket head cap screw</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3ZxIf25">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/c4qvM42">Amazon / Geniuslink</a></td><td>AE: pick M2.5 x 6mm. Raspberry Pi to the rack inserts.</td></tr>
+<tr><td class="qty">×4</td><td><strong>M3 x 6 mm countersunk screw</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3afYbHx">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/PbOMym">Amazon / Geniuslink</a></td><td>AE: pick M3 x 6mm. Side lid to the tray inserts.</td></tr>
+<tr><td class="qty">1</td><td><strong>PLA filament 1.75 mm, 1 kg</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c4oB2uo9">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/0zdNAlQ">Amazon / Geniuslink</a></td><td>About 350 g for tray, rack, lid and stand. Any colour.</td></tr></tbody></table></section><section class="category"><h2>Tools <span>5 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>Soldering iron kit with stand and solder</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3aa2io5">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/wcrn9R">Amazon / Geniuslink</a></td><td>AE: pick the 110V US plug. Solders the USB-C plug and sets the inserts.</td></tr>
+<tr><td class="qty">1</td><td><strong>Heat-set insert tip set for soldering iron</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3dZ950h">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/BvQFH">Amazon / Geniuslink</a></td><td>Keeps the 14 inserts square. Match the tip thread to your iron.</td></tr>
+<tr><td class="qty">1</td><td><strong>Metric hex key set (1.5-10 mm)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3bZIGvf">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/3g5DG0">Amazon / Geniuslink</a></td><td>Needs 2 mm (M2.5, M3 countersunk) and 2.5 mm (M3 socket head). AE: pick the 8PCS set.</td></tr>
+<tr><td class="qty">1</td><td><strong>Wire stripper</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3dsCtYt">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/uNNLB">Amazon / Geniuslink</a></td><td>Strips the patch cable jacket and the USB-C socket wires.</td></tr>
+<tr><td class="qty">1</td><td><strong>Digital multimeter</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/e/_c3nasDNT">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/8h4Mwlw">Amazon / Geniuslink</a></td><td>Checks for 5 V at the inner plug before it goes into the Pi.</td></tr></tbody></table></section>
+<section class="more"><h2>More projects <span>Bill of Material pages</span></h2><ul><li><a href="https://toolknox.github.io/hawkridge-ball-balancing-plate-robot/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=raspberry-pi-nas-printed-case">Ball-Balancing Plate Robot (Raspberry Pi, Vision PID) - remix</a></li><li><a href="https://toolknox.github.io/hawkridge-poseidon-open-syringe-pump/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=raspberry-pi-nas-printed-case">Poseidon Open Syringe Pump - Arduino CNC Shield Lab Pump - remix of poseidon</a></li><li><a href="https://toolknox.github.io/hawkridge-pet-food-dispenser-level-sensing/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=raspberry-pi-nas-printed-case">Pet Food Dispenser with Level Light Bar (ESP32) - remix</a></li></ul></section>
+        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.<p class="disclosure">As an Amazon Associate I earn from qualifying purchases. AliExpress links on this page are affiliate links too.</p></footer>
+  </main>
+</body>
+</html>
